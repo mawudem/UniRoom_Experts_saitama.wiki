@@ -1,4 +1,3 @@
-Bien sûr, voici un guide de wiki pour l'utilisateur final du code JavaScript que vous avez fourni :
 
 ## Introduction
 
